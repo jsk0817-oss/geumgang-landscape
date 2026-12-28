@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jsk0817-oss.github.io/geumgang-landscape/sitemap.xml
