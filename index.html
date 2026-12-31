@@ -387,6 +387,12 @@
     .overview-table th { width: 22%; white-space: nowrap; color: var(--navy-deep); font-weight: 700; background: var(--bg-soft); }
     .overview-table td { color: var(--ink); word-break: keep-all; }
     .overview-note { margin-top: 12px; font-size: 0.8rem; color: var(--muted); }
+    .records-wrap { background: #fff; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+    .records-table th { white-space: nowrap; }
+    .records-table td.yr { white-space: nowrap; font-weight: 700; color: var(--navy-deep); width: 78px; }
+    .records-table td.org { white-space: nowrap; color: var(--muted); width: 170px; }
+    .records-table tr:last-child td { border-bottom: none; }
+    @media (max-width: 680px) { .records-table td.org { white-space: normal; width: auto; font-size: 0.8rem; } }
 
     @media (max-width: 980px) {
       .split-business { background: var(--navy-deep); padding: 72px 20px; }
@@ -429,7 +435,9 @@
       <nav>
         <a href="#business">사업분야</a>
         <a href="#about">기업강점</a>
-        <a href="#license">면허·공무행정</a>
+        <a href="#license">회사개요</a>
+        <a href="#records">시공실적</a>
+        <a href="#trees">수목보유</a>
         <a href="#faq">질문</a>
         <a class="nav-cta" href="https://pf.kakao.com/_IxenUG/chat" target="_blank" rel="noopener noreferrer">온라인 문의</a>
       </nav>
@@ -607,6 +615,89 @@
           </table>
           <p class="overview-note">※ 나라장터(G2B)·대한전문건설협회·전문건설공제조합 공식 기준 정보입니다.</p>
         </div>
+      </div>
+    </section>
+
+    <section id="records" class="standard soft">
+      <div class="container">
+        <div class="sec-head">
+          <div class="eyebrow">관급 · 공공 실적</div>
+          <h2>연도별 주요 시공 실적 (2024~2026)</h2>
+          <p>나라장터 계약 기준 23건의 최근 공공 조경공사 시공 내역입니다.</p>
+        </div>
+        <div class="records-wrap">
+          <table class="records-table">
+            <thead>
+              <tr>
+                <th>연도</th>
+                <th>공사명</th>
+                <th>발주기관</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="yr">2026년</td><td>진주시 소나무 재해위험목 제거사업(인담지구)</td><td class="org">경상남도 진주시</td></tr>
+              <tr><td class="yr">2026년</td><td>제일병원 신설 횡단보도 앞 가로수 이식공사</td><td class="org">경상남도 진주시</td></tr>
+              <tr><td class="yr">2026년</td><td>2026년 상반기 학교 수목 전정공사</td><td class="org">진주교육지원청</td></tr>
+              <tr><td class="yr">2026년</td><td>2026년 상반기 정촌산업단지 환경정비공사</td><td class="org">경상남도 진주시</td></tr>
+              <tr><td class="yr">2026년</td><td>선학산 등산로변 공영주차장 화장실옹벽 주변 오죽식재공사</td><td class="org">경상남도 진주시</td></tr>
+              <tr><td class="yr">2026년</td><td>반성천(사봉지구) 지장목 제거공사</td><td class="org">경상남도 진주시</td></tr>
+              <tr><td class="yr">2026년</td><td>나래공원 맨발길 조성사업</td><td class="org">경상남도 진주시</td></tr>
+              <tr><td class="yr">2025년</td><td>평거동 339번지 일원 조경지 정비공사</td><td class="org">경상남도 진주시</td></tr>
+              <tr><td class="yr">2025년</td><td>진주종합경기장 천연잔디 보식 및 정비공사</td><td class="org">경상남도 진주시</td></tr>
+              <tr><td class="yr">2025년</td><td>공원내 시설물 보수공사(평거무지개공원외 1개소)</td><td class="org">경상남도 진주시</td></tr>
+              <tr><td class="yr">2025년</td><td>2025년 산림욕장 정비사업</td><td class="org">경상남도 진주시</td></tr>
+              <tr><td class="yr">2025년</td><td>나불천 복개도로 일원 예초작업</td><td class="org">경상남도 진주시</td></tr>
+              <tr><td class="yr">2025년</td><td>국도 제2호선 가로수 및 가로화단 수목전정공사</td><td class="org">경상남도 진주시</td></tr>
+              <tr><td class="yr">2025년</td><td>선학산 등산로변 공영주차장 조성 조경공사</td><td class="org">경상남도 진주시</td></tr>
+              <tr><td class="yr">2024년</td><td>하반기 혁신지구 가로화단 및 중앙화단 제초작업</td><td class="org">경상남도 진주시</td></tr>
+              <tr><td class="yr">2024년</td><td>화정초등학교 작은학교살리기 시설개선(화단공사)</td><td class="org">의령 화정초등학교</td></tr>
+              <tr><td class="yr">2024년</td><td>케이블카 선로 일대 제초작업 용역</td><td class="org">사천시시설관리공단</td></tr>
+              <tr><td class="yr">2024년</td><td>2024년 공원녹지 유지관리 3차사업(문산금산사봉지구)</td><td class="org">경상남도 진주시</td></tr>
+              <tr><td class="yr">2024년</td><td>와룡지구 파크골프장 안전휀스 정비공사</td><td class="org">경상남도 진주시</td></tr>
+              <tr><td class="yr">2024년</td><td>충무공동 외 1개소 도로변 풀베기</td><td class="org">경상남도 진주시</td></tr>
+              <tr><td class="yr">2024년</td><td>2024년 농촌취약지역 국공립어린이집 보육시설 환경개선공사(반성어린이집)</td><td class="org">경상남도 진주시</td></tr>
+              <tr><td class="yr">2024년</td><td>공원 내 조경지 정비사업</td><td class="org">경상남도 진주시</td></tr>
+              <tr><td class="yr">2024년</td><td>천년다향길 가로수 정비사업</td><td class="org">하동군 농업기술센터</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="overview-note" style="margin-top:12px;">※ 2024~2026년 나라장터 계약 기준 주요 실적이며, 이전 실적(2021~2023년 진양호 꿈키움동산 조경식재공사, 진주종합경기장 잔디 생육작업, 자녀안심 그린숲 조성사업 등)은 위 공개용 공사지명원에서 확인하실 수 있습니다.</p>
+      </div>
+    </section>
+
+    <section id="trees" class="standard">
+      <div class="container">
+        <div class="sec-head">
+          <div class="eyebrow">직영 농원</div>
+          <h2>수목 보유 현황</h2>
+          <p>직영 농원에서 직접 재배·관리하는 주요 조경수 및 관목류 보유 현황입니다.</p>
+        </div>
+        <div class="records-wrap">
+          <table class="records-table">
+            <thead>
+              <tr>
+                <th>수종</th>
+                <th>규격</th>
+                <th style="text-align:right;">보유 수량</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td style="font-weight:700;">조형소나무</td><td>R20</td><td style="text-align:right;">300주</td></tr>
+              <tr><td style="font-weight:700;">소나무</td><td>R20</td><td style="text-align:right;">200주</td></tr>
+              <tr><td style="font-weight:700;">이팝나무</td><td>R10</td><td style="text-align:right;">200주</td></tr>
+              <tr><td style="font-weight:700;">왕벚나무</td><td>R12</td><td style="text-align:right;">100주</td></tr>
+              <tr><td style="font-weight:700;">서양측백</td><td>H2.0</td><td style="text-align:right;">100주</td></tr>
+              <tr><td style="font-weight:700;">홍가시나무</td><td>H2.0</td><td style="text-align:right;">100주</td></tr>
+              <tr><td style="font-weight:700;">해당화</td><td>R10</td><td style="text-align:right;">100주</td></tr>
+              <tr><td style="font-weight:700;">느티나무</td><td>R20</td><td style="text-align:right;">50주</td></tr>
+              <tr><td style="font-weight:700;">심산해당화</td><td>R15</td><td style="text-align:right;">50주</td></tr>
+              <tr><td style="font-weight:700;">단풍나무</td><td>R10</td><td style="text-align:right;">30주</td></tr>
+              <tr><td style="font-weight:700;">관목류</td><td>H0.3 × W0.3</td><td style="text-align:right;">다량 보유</td></tr>
+              <tr><td style="font-weight:700;">프리미엄 소장형 수목</td><td>—</td><td style="text-align:right;">별도 문의</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="overview-note" style="margin-top:12px;">※ 교목류 합계 약 1,230주 외 관목류 다량 보유. 수종·규격·출하 일정은 전화(055-743-7333) 또는 카카오톡으로 문의해 주세요.</p>
       </div>
     </section>
 
